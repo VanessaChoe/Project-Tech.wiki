@@ -68,6 +68,8 @@ Als iemand die op zoek is naar een reisbuddy om te reizen ben je voornamelijk be
 
 1.5 Wireframe
 
+Linkje naar mijn wireframe: https://miro.com/app/board/uXjVO6CKSpA=/?share_link_id=476429759207
+
 
 
 ### Week 2
