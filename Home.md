@@ -73,3 +73,41 @@ Linkje naar mijn wireframe: https://miro.com/app/board/uXjVO6CKSpA=/?share_link_
 
 
 ### Week 2
+
+**Assignment**
+
+1. Repository Awesome Read.me
+2. Repository EbookFoundation/free-programming-books Read.me
+3. Repository freeCodeCamp/freeCodeCamp
+
+Wat hebben de Read.me met elkaar gemeen?
+
+- Veel bulletpoints waar linkjes in worden gezet.
+- License onderaan de Read.me
+
+Wat is de opouw/structuur van de Read.me
+
+1. Afbeelding als "voorblad" --> Beginstuk is gecentreerd.
+2. Bulletpoints waar linkjes in worden gezet.
+3. Overige content
+4. License
+
+
+
+
+
+### Week 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
