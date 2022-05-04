@@ -1,5 +1,5 @@
-**Progressive Enhancement**
+# Progressive Enhancement
 
-**API's research**
+# API's research
 
-**Client-side Component**
+# Client-side Component
