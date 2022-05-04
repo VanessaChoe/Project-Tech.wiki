@@ -1,6 +1,6 @@
 ### Week 1
 
-**1.1 Concept**
+**1.1 Concept** 
 
  Een app om een reis buddy te zoeken of groepsreizen.
 
