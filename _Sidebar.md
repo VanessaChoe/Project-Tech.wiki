@@ -6,10 +6,10 @@
 * 📱 [Interface, Design & Styling](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Interface,-Design-&-Styling)
 
 # 🛫 Configuration
-* 🖲 [Version Control](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Idee%C3%ABn-en-concepten)
-* 🛠 [Local Dev Environment](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Target-&-audience-(Gebruikersonderzoek))
-* 🔵 [Linters and Standards](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Jobstories)
-* 💻 [Deployment](https://github.com/VanessaChoe/Project-Tech/wiki/Requirement-list)
+* 🖲 [Version Control](https://github.com/VanessaChoe/Project-Tech/wiki/Version-Control)
+* 🛠 [Local Dev Environment](https://github.com/VanessaChoe/Project-Tech/wiki/Local-Dev-Environment)
+* 🔵 [Linters and Standards](https://github.com/VanessaChoe/Project-Tech/wiki/Linters-&-Standards)
+* 💻 [Deployment](https://github.com/VanessaChoe/Project-Tech/wiki/Deployment)
 
 # 🛫 Server side
 * 🔧 [Template Engine](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Idee%C3%ABn-en-concepten)
