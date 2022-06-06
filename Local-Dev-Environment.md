@@ -1,0 +1,48 @@
+**Visual Code Studio**
+
+De code editor die ik gebruik is VS Code. Deze code editor heb ik ook voor de andere technische vakken gebruikt uit het eerste en tweede jaar. Ik heb dus verder nooit een andere code editor gebruikt. Daarnaast gebruiken ook veel klasgenoten VS Code en veel mensen in tutorials gebruiken ook VS Code. De kleurenthema in VSC die ik al standaard gebruik is 'dark+ (default dark). 
+
+In VSC gebruik ik ook nog de extension _'EJS Language Support'_. Dit was een stuk fijner voor het schrijven van code in je ejs bestanden. Tijdens het schrijven van je code werden er opties gegeven van code die je vervolgens kon selecteren en niet zelf volledig uit hoefde te schrijven. Dit zorgt ervoor dat je minder snel fouten in je code maakt en dat je sneller klaar bent.
+
+<img width="1401" alt="extensie" src="https://user-images.githubusercontent.com/90140769/168484137-4300e9cd-c34e-476a-bcc7-b745eb508d44.png">
+
+
+**Terminal**
+
+Ik gebruikte eerst de terminal op mijn mac. Deze terminal had toen nog geen enkele thema alleen een witte achtgrond en zwarte letters. Een klasgenoot merkte vervolgens op dat mijn terminal niet heel overzichtelijk was en raadde toen aan om een kleurenthema (https://ohmyz.sh/) te installeren. Na het installeren van deze thema merkte ik al gauw dat het een stuk overzichtelijker was, doordat bijvoorbeeld errors, mapjes en je commands al in verschillende kleuren werden weergeven.
+
+<img width="1022" alt="kleurenthema" src="https://user-images.githubusercontent.com/90140769/168484127-6963ee52-6e7f-4ecd-ab38-0b0efc5f1dc2.png">
+
+# Linters and Standards
+
+**Eslint Lint**
+
+Ik heb voor Eslint gekozen als linter om te gebruiken voor mijn werk. Eslint heeft een paar goede voordelen namelijk:
+
+1. ESLint vindt snel problemen in je code en kan ze ook automatisch snel voor je oplossen (Voorbeeld: syntax en stylistsic errors). 
+2. 'Enforce code style'
+3. _"Can help you write better code by enforcing best practices."_
+4. _"Makes sure everybody codes in the same ‘dialect’"_
+
+Eslint heb ik via de terminal geïnstalleerd met de user guide _'Getting started'_ van https://eslint.org/. Na het installeren moest ik Eslint ook nog configureren, dit heb ik ook in de terminal gedaan met de command "npm init @eslint/config". Bij het vinden van problemen en errors voer ik de command _"npm run lint ...."_ in. Nadat ik dit heb gedaan verschijnt er een heel overzicht van de fouten in mijn code per regel en bestand. Ik heb dus geen extensie gebruikt van VSC om Eslint te installeren. Verder lees je hieronder de inhoud van het Eslint package.
+
+- Framework: react (kan goed gecombineerd worden met Express, bekend om Virtual Dom Feature)
+- Waar wordt mijn code ingerunt?: browser, node (code wordt ook gebruikt in localserver:3000, dus ook gekozen voor browser)  
+- Framework: React (goed voor node.js)                
+- Styleguide: airbnb (wordt het meest gebruikt in de werled)
+- Format config: JSON
+
+Bronnen: slides week 3 dlo, https://eslint.org/ , https://blog.cloudanalogy.com/how-to-improve-your-javascript-code-quality-with-eslint/ , https://enlear.academy/5-best-javascript-style-guides-640485e7b630 , https://www.crowdbotics.com/blog/most-compatible-frontend-backend-framework-pairings
+
+**Prettier**
+
+Ik heb _'Prettier'_ gekozen om te gebruiken als format om de volgende redenen:
+
+1. Prettier is fijn om te gebruiken als je in een team werkt.
+2. Styleguide
+3. Verandert de structuur van je css naar een overzichtelijkere structuur, maar niet de code zelf.
+5. Support veel codeertalen.
+6. Voorkomt dat de gebruiker fouten maakt.
+
+Bronnen: https://prettier.io/docs/en/install.html , https://www.youtube.com/watch?v=Gmz27agvLYg, https://enlear.academy/eslint-vs-prettier-57882d0fec1d
+
