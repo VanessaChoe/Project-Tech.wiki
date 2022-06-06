@@ -1,0 +1,3 @@
+Door middel van een Location API probeer ik de gebruiker iedere keer na het invullen van een vraag, automatisch door te sturen naar de volgende vraag op dezelfde pagina. De gebruiker hoeft zo zelf niet iedere keer na een vraag te scrollen naar de volgende vraag.
+
+In het formulier heb ik dus voor elke vraag een section gemaakt met een id. Door middel van de location API wordt er via een button een section met id aangeroepen waardoor de je gelijk de volgende vraag ziet verschijnen en zelf niet door hoeft te scrollen. Bij het uitzetten van JavaScript krijgt de gebruiker de vragen allemaal in 1 keer te zien en moet de gebruiker dus zelf scrollen na het beantwoorden van elke vraag.
