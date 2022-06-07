@@ -6,15 +6,15 @@
 * 📱 [Interface, Design & Styling](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Interface,-Design-&-Styling)
 
 # 🛫 Configuration
-* 🖲 [Version Control](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-2.-Configuration)
-* 🛠 [Local Dev Environment](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-2.-Configuration)
-* 🔵 [Linters and Standards](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-2.-Configuration)
-* 💻 [Deployment](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-2.-Configuration)
+* 🖲 [Version Control](https://github.com/VanessaChoe/Project-Tech/wiki/Version-Control)
+* 🛠 [Local Dev Environment](https://github.com/VanessaChoe/Project-Tech/wiki/Local-Dev-Environment)
+* 🔵 [Linters and Standards](https://github.com/VanessaChoe/Project-Tech/wiki/Linters-&-Standards)
+* 💻 [Deployment](https://github.com/VanessaChoe/Project-Tech/wiki/Deployment)
 
 # 🛫 Server side
-* 🔧 [Template Engine](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-3.-Server-side)
-* ⚙️ [Application Structure](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-3.-Server-side)
-* ⚙️ [Database Structure](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-3.-Server-side)
+* 🔧 [Template Engine](https://github.com/VanessaChoe/Project-Tech/wiki/Template-Engine)
+* ⚙️ [Application Structure](https://github.com/VanessaChoe/Project-Tech/wiki/Application-Structure)
+* ⚙️ [Database Structure](https://github.com/VanessaChoe/Project-Tech/wiki/Database-Structure)
 
 # 🛫 Client side
 * ⁉️ [Progressive Enhancement](https://github.com/VanessaChoe/Project-Tech/wiki/Progressive-Enhancement)
@@ -23,6 +23,6 @@
 * 📃 [Readme](https://github.com/VanessaChoe/Project-Tech/wiki/Readme)
 
 # 🛫 Meta
-* 📝 [Feedback](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-5.-Meta)
-* 📉 [Process](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-5.-Meta)
-* 📖 [Resources](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-5.-Meta)
+* 📝 [Feedback](https://github.com/VanessaChoe/Project-Tech/wiki/Feedback)
+* 📉 [Process](https://github.com/VanessaChoe/Project-Tech/wiki/Process)
+* 📖 [Resources](https://github.com/VanessaChoe/Project-Tech/wiki/Resources)
