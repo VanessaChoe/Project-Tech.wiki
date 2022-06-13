@@ -1,3 +1,5 @@
+## Jobstories
+
 Aan de hand van mijn concept heb ik 5 jobstories opgesteld:
 
 1. Als ik een reis maatje zoek dan wil ik een buddy hebben die naar dezelfde plek wil reizen zodat we samen op reis kunnen gaan.
@@ -11,7 +13,7 @@ Aan de hand van mijn concept heb ik 5 jobstories opgesteld:
 5. Als ik een reis maatje zoek dan wil ik graag eerst een persoonlijke profiel aan kunnen maken zodat ik gegevens over mezelf niet nog een keer hoeft te benoemen bij een gesprek.
 
 
-**Interacties**
+## Interacties
 
 1. Filteren op plaats/land
 
@@ -23,6 +25,15 @@ Aan de hand van mijn concept heb ik 5 jobstories opgesteld:
 
 5. Formulier
 
+## Feature
+
 Gekozen interactie/feature: 1. Filteren op plaats/land
 
-De filter feature wordt in de vorm van een alfabetische schema nagemaakt. De gebruiker kiest een letter en aan de hand daarvan verschijnen er landen. (De filter feature wordt in de vorm van van buttons gemaakt bestaande uit linkjes. De gebruiker krijgt een overzicht aan keuzes te zien en filtert zo steeds verder tot er een TravelBuddy match uitkomt.)
+De filter feature wordt in de vorm van een formulier gemaakt, bestaande uit twee vragen:
+
+1. Met welk geslacht de gebruiker op vakantie wil gaan
+2. Naar welk continent
+
+Naast de feauture filteren, moet er ook een update plaatsvinden. De update houdt in dat de data in je database wordt geupdate, denk hierbij dat je je matches kan opslaan en terugzien. 
+
+Meer hierover bij [database structure](https://github.com/VanessaChoe/Project-Tech/wiki/Database-Structure). 
