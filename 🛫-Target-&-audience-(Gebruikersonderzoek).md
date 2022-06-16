@@ -31,7 +31,6 @@ Daarom ben ik onderzoek gaan doen naar verschillende matching applicaties die al
    - **Tourbar** --> Filteren op land/bestemming, het is voor de gebruiker erg belangrijk om te bepalen naar welk land hij/zij op vakntie 
                      wil gaan. Dit moet ook weer worden besproken met je TravelBuddy! Daarom is het handig om vantevoren te kunnen bepalen 
                      waar je op vakantie wil gaan. Filteren op land/bestemming neem ik dus ook mee. 
-
                      Ik zal in mijn applicatie het filteren op land/bestemming een kleine twist geven... De gebruiker kan filteren op 
                      continent en land, maar niet op een bestemming binnen het land. De matches krijgen een random bestemming in het gekozen 
                      land aangewezen als "verrassing" en mogen samen afstemmen of ze dat willen, dit kunnen ze bijvoorbeeld tijdens het 
