@@ -1,4 +1,45 @@
-**Git, hoe gebruik ik Github?**
+## **Github?**
+
+**Wat is Github**
+
+klejflkjkl.sdlfkdlkfl;fd
+
+**Commands**
+
+Hieronder zijn voorbeelden van commands die ik gebruikte en heb meegenomen van het vak webapplicaties van het eerste jaar:
+
+     -] $			   prompt
+     rm			           command
+     -f			           options
+     foo.text		           arguments
+     ls (map naam)		   list directory (kan je kijken wat er in je map zit)             
+
+     pwd			   print working directory (je ziet waar je zit)
+     cd			           change work directory
+     touch			   nieuw bestand aanmaken
+     mkdir			   make directory (mapje maken)
+     ls 			   kijken of alles goed is
+     ls -al
+     ls -a
+     ls -l			   krijg je meer informatie
+     rm			           remove
+     mv			           move
+     cp			           copy
+     git clone url		
+     git status	
+     git -A		           bestanden toevoegen om te comitten
+     git commit -m 	           bestanden comitten 
+     git push -u origin master
+
+     git reset HEAD^		   commit verwijderen		
+     cd ~/.ssh			   kijken of je al ssh key hebt
+
+     cd 			   kom je in je map
+     mkdir demo
+     :qa!			   eruit
+     git remote add origin
+
+**Hoe gebruikte ik Github?**
 
 Toen ik voor het eerst met Github werkte, moest ik een personal acces token nummer aanmaken voordat ik verder kon. Deze code had ik toen niet goed aangemaakt waardoor ik steeds niet verder kon. Na een tijdje had ik de code weer opnieuw aangemaakt met de juiste instellingen en kon toen verder gaan met het uploaden van files naar mijn github.
 
