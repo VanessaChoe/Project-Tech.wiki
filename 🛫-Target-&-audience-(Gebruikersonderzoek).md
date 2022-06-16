@@ -4,11 +4,11 @@ De doelgroep die bij mijn matching applicatie hoort zijn mensen die van reizen h
 
 **Situatie van een gebruiker**
 
-Als iemand die op zoek is naar een reisbuddy om te reizen ben je voornamelijk bezig met het vinden van de juiste persoon om mee te reizen. Hierbij is het belangrijk dat je bijvoorbeeld redelijk dezelfde interesses hebt en dat je een klik hebt met de juiste persoon. Denk hierbij aan hobby's, ervaringen, geslacht en cultuur etc. Daarom is het belangrijk om je reisbuddy zo goed mogelijk te leren kennen voordat je samen op reis gaat. Belangrijke zaken die hier ook naar boven komen zijn bijvoorbeeld ook data's, budget, de soorten reizen en verblijven etc. Een goede app moet deze behoeften kunnen oplossen.
+Iemand die op zoek is naar een reisbuddy om te reizen, is voornamelijk bezig met het vinden van de juiste persoon om mee te reizen. Hierbij is het belangrijk dat je bijvoorbeeld redelijk dezelfde interesses hebt en dat je een klik hebt met de juiste persoon. Denk hierbij aan hobby's, ervaringen, geslacht en cultuur etc. Daarom is het belangrijk om je reisbuddy zo goed mogelijk te leren kennen voordat je samen op reis gaat. Belangrijke zaken die hier ook naar boven komen zijn bijvoorbeeld ook data's, budget, de soorten reizen en verblijven etc. Een goede app moet deze behoeftes kunnen oplossen.
+
+Daarom ben ik onderzoek gaan doen naar verschillende matching applicaties die al bestaan en heb ik gekeken hoe deze apps de behoeftes oplossen.
 
 **Vergelijkbare apps**
-
-Handige feautures:
 
 1. Tinder: Tinder heeft vergelijkbare functies die aansluiten op de interacties die ik heb bedacht. Bij Tinder denk je al snel aan swipen en chatten. Ook het filteren op geslacht komt hier van toepassingen.
 
@@ -38,3 +38,7 @@ Handige feautures:
                      chatten bespreken. 
 
                      * Filteren op land/bestemming
+
+   - **TravelBuddy** --> Van TravelBuddy neem ik geen feature mee. De features die ik hier zou kunnen meenemen, zoals de feed en profiel 
+                         zouden dan meer nieuwe toevoeging van features zijn.
+                  
