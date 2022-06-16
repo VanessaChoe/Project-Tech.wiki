@@ -2,7 +2,7 @@
 
 Tijdens blok Tech voor school heb ik de opdracht gekregen om in ongeveer 4 weken tijd een feature te maken voor een matching applicatie. De feature die ik heb gekozen is filteren. De gebruiker kan door middel van een filter functie een match maken met een TravelBuddy om te reizen.
 
-Benieuwd naar mijn onderzoek achter mijn feature en concept? Neem snel een kijkje door mijn [wiki](https://github.com/VanessaChoe/Project-Tech/wiki/1.-Concept)!👀
+Benieuwd naar mijn onderzoek achter mijn feature en concept? Neem snel een kijkje door mijn [wiki](https://github.com/VanessaChoe/Project-Tech/wiki/%F0%9F%9B%AB-Idee%C3%ABn-en-concepten)!👀
 
 Benieuwd naar mijn matching applicatie TravelBuddies? Klik op de volgende link:
 > https://travelbuddyapp-pt.herokuapp.com/
