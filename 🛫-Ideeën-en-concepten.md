@@ -1,6 +1,6 @@
 ## Blok Tech
 
-In dit blok heb ik de opdracht gekregen om met frontend en backend een feature te maken voor een random matching applicatie. Het concept wat ik heb gekozen is een matching applicatie om matches te maken met random mensen om samen te reizen naar een willekeurig bestemming in een land. Deze applicatie heet TravelBuddy. De feature die ik hierbij maak is een filter functie. Voor deze opdracht hoefde ik geen volledige matching applicatie te maken, 1 feauture uitwerken is genoeg.
+In dit blok heb ik de opdracht gekregen om met frontend en backend een feature te maken voor een matching applicatie wat ik zelf mag bedenken. Het concept wat ik heb gekozen, is een matching applicatie om matches te maken met random mensen om samen te reizen naar een willekeurig bestemming in een land. Deze applicatie heet TravelBuddy. De feature die ik hierbij maak is een filter functie. Voor deze opdracht hoefde ik geen volledige matching applicatie te maken, 1 feauture uitwerken was genoeg.
 
 ## Ideeën concepten
 
