@@ -15,15 +15,19 @@ Aan de hand van mijn concept heb ik 5 jobstories opgesteld:
 
 ## Interacties
 
-1. Filteren op plaats/land
+Na het bedenken van de jobstories, ben ik voor elk jobstorie gaan bedenken welke interactie erbij hoort.
 
-2. Filteren op interesses
+Jobstorie 1: Filteren op plaats/land
 
-3. Filteren op geslacht of swipen
+Jobstorie 2: Filteren op interesses
 
-4. Filteren op datum
+Jobstorie 3: Filteren op geslacht of swipen
 
-5. Formulier
+Jobstorie 4: Filteren op datum
+
+Jobstorie 5: Formulier
+
+De interacties die ik uiteindelijk heb gekozen zijn filteren op plaats/land en filteren op geslacht of swipen. Het filteren op geslacht en plaats/land zijn vereisten keuzes voor de gebruiker, zoals eerder genoemd. Filteren op interesses en datum los ik dan op met een chatfunctie, waarmee de gebruiker zelf met zijn TravelBuddy zulke onderwerpen kunt bespreken. Het formulier voor een persoonlijk profiel laat ik zitten.
 
 ## Feature
 
@@ -33,7 +37,3 @@ De filter feature wordt in de vorm van een formulier gemaakt, bestaande uit twee
 
 1. Met welk geslacht de gebruiker op vakantie wil gaan
 2. Naar welk continent
-
-Naast de feauture filteren, moet er ook een update plaatsvinden. De update houdt in dat de data in je database wordt geupdate, denk hierbij dat je je matches kan opslaan en terugzien. 
-
-Meer hierover bij [database structure](https://github.com/VanessaChoe/Project-Tech/wiki/Database-Structure). 
