@@ -4,27 +4,27 @@
 
 Code editors zijn text editors die gespecialiseerd zijn in het schrijven van software. Code editors maken het schrijven en lezen van broncode gemakkelijker door elementen en routines te onderscheiden, zodat programmeurs hun code gemakkelijker kunnen bekijken.
 
-Er bestaan heel veel code editors voor verschillende talen. De code editor waarmee ik nu werk is Visual Studio Code. Ik heb dan ook besloten om een code editor te onderzoeken die bijna hetzelfde is als Visual Studio Code om te kijken welke van de twee theoretisch gezien beter is .
+Er bestaan heel veel code editors voor verschillende talen. De code editor waarmee ik nu werk is Visual Studio Code. Ik heb dan ook besloten om een paar code editors te onderzoeken die bijna hetzelfde zijn als Visual Studio Code om te kijken welke van de code editors theoretisch gezien beter is.
 
-> **Visual Studio Code**
+**Visual Studio Code**
+
+![Visual_Studio_Code_1 35_icon svg](https://user-images.githubusercontent.com/90140769/176731307-fc555633-617d-4fea-ae96-c0b1151dd66d.png)
 
 Voordelen:
 
--
--
--
--
--
+- Beschikbaar voor macOs, Linux en Windows.
+- Support 100 verschillende talen.
+- Syntax highlighting, bracket matching, auto-indententaion, box selection en snippets ect.
+- Gratis.
+- Begrijpt semantische code. 
+- Goede debugger
+- Live share
 
 Nadelen:
 
--
--
--
--
--
+- Je moet voel plugins zelf installeren
 
-> **Sublime Text**
+**Sublime Text**
 
 Voordelen:
 
@@ -32,27 +32,51 @@ Voordelen:
 - Je kan veel talen gebruiken: makkelijk te gebruiken.
 - Apple silicon and linux arm64
 - Split editing
-- Plugin API
+- Plugin makkelijker te gebruiken.
 - Cross-Platform UI: Sublime Text kan op Mac OS X, Windows en Linux worden gebruikt. De interfaces blijven allemaal hetzelfde.
 
 Nadelen:
 
-- Je krijgt een de hele tijd een pop van dat je moet betalen
--
--
--
--
+- Je krijgt een de hele tijd een pop van dat je moet betalen op de gratis versie.
+- Werken met een license op een nieuw apparaat.
+
+**Atom**
+
+Voordelen:
+
+- Te gebruiken op Windows, macOS en Linux 
+- Te gebruiken met de volgende talen: C, C++, COBOL, HTML, CSS, Java, PHP, Ruby, Scala, and SQL.
+- Erg fijn om samen te gebruiken met Git en Github
+- Gratis
+- Developers kunnen via operatings systems werken.
+- Screen splitting
+- Auto replace, search en replace feature.
+- Customizable text editor.
+
+Nadelen:
+
+- Ingebouwde functies meer via extensies en third-party applicaties.
+- Als beginner kan het best een tijdje duren om je plugins en configuratie op orde te hebben.
+- Laadt langzamer (1-3 seconden) dan Sublime Text en Visual Studie Code. Kan niet zo goed grote bestanden aan.
+
+***
 
 
-Code editor die ik gebruik:
+**Code editor die ik gebruik:**
 
 De code editor die ik uiteindelijk heb gekozen/gebruik is VS Code. Deze code editor heb ik ook voor de andere technische vakken gebruikt uit het eerste en tweede jaar. Ik heb dus verder nooit een andere code editor gebruikt. Daarnaast gebruiken ook veel klasgenoten VS Code en veel mensen in tutorials gebruiken ook VS Code. Ik gebruik VS code dus al vanaf het begin en heb ook geen andere code editors gebruikt, waardoor ik zelf niet de behoefte heb om met een andere code editor te werken.
 
-Voor mijn code editor heb ik nog een thema geïnstalleerd. De kleurenthema in VSC die ik al standaard gebruik is 'dark+ (default dark). Deze is nukjkjbjhbjkhjkhfjkhjk
+Uit het vooronderzoek is ook te zien dat Visual Studio Code genoeg voordelen heeft om ermee te werken.
+
+**Extensions/Plug ins**
+
+Voor mijn code editor heb ik nog een thema geïnstalleerd. De kleurenthema in VSC die ik al standaard gebruik is 'dark+ (default dark). Deze heb ik later verandert naar One Dark Pro, omdat je toch meer verschil zag in kleur (bijvoorbeeld groeperingen).
 
 In VSC gebruik ik ook nog de extension _'EJS Language Support'_. Dit was een stuk fijner voor het schrijven van code in je ejs bestanden. Tijdens het schrijven van je code werden er opties gegeven van code die je vervolgens kon selecteren en niet zelf volledig uit hoefde te schrijven. Dit zorgt ervoor dat je minder snel fouten in je code maakt en dat je sneller klaar bent.
 
 <img width="1401" alt="extensie" src="https://user-images.githubusercontent.com/90140769/168484137-4300e9cd-c34e-476a-bcc7-b745eb508d44.png">
+
+Bronnen: [https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews](https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews), [https://www.hostinger.com/tutorials/best-code-editors#3_Atom](https://www.hostinger.com/tutorials/best-code-editors#3_Atom)
 
 **Terminal**
 
