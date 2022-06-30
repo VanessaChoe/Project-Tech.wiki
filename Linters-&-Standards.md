@@ -1,16 +1,65 @@
 # Linters and Standards
 
+## Formatter
+
+**Wat is een format?**
+
+Een format zorgt ervoor dat je code er overal consistent uitziet door rules op te zetten. Consistentie in je code zorgt ervoor dat je zelf makkelijk door je code kunt kijken, maar ook iemand anders. Daarnaast is het ook fijn om een format te gebruiken als je in een team werkt, omdat iedereen anders codeert. Door een format te gebruiken en rules op te zetten zorg je ervoor dat de code die iedereen schrijft in 1 consistente stijl wordt overgezet waar je verder aan werkt.  
+
+**Voorbeelden van formatters:**
+
+**1. Prettier**
+
+Voordelen:
+
+1. Prettier is fijn om te gebruiken als je in een team werkt.
+2. Styleguide.
+3. Verandert de structuur van je css naar een overzichtelijkere structuur, maar niet de code zelf.
+5. Support veel codeertalen.
+6. Voorkomt dat de gebruiker fouten maakt.
+7. Je kan zelf rules bepalen / configureren.
+8. Makkelijk en snel om te installeren en te gebruiken.
+
+**2. [Beautifier](https://codebeautify.org/)**
+
+Je hebt ook websites waar je bijvoorbeeld de code van je JavaScript of json file kopieert en plakt in een soort van _'validator'_. Deze runt de door jouw gekozen code en laat een mooie versie ervan zien. Beautify doet dit voor json files.
+
+Een voorbeeld van zo'n een website is Beautifier. Deze website is gericht op JavaScript bestanden. 
+
+<img width="1440" alt="Schermafbeelding 2022-06-30 
+<img width="1440" alt="Schermafbeelding 2022-06-30 om 22 09 27" src="https://user-images.githubusercontent.com/90140769/176769425-5a443fdd-fc3c-44eb-bcd4-ef8d6ce3be5e.png">
+om 22 09 27" src="https://user-images.githubusercontent.com/90140769/176768997-a407dfbe-c465-4a4f-958c-c24b0f43c464.png">
+
+
 ## Linters
 
-**Wat is a Linter?**
+**Wat is een Linter?**
 
 Linter is een tool die code analyseert op (stylistische) errors en bugs. De Linter geeft dit aan zodat de gebruiker zijn code weer kan aanpassen. Dit zorgt voor consistentie in je code.
 
 Welke Linters bestaan er? 
 
+**1. JSLInt**
+
+Voordelen:
+
+1. Je hoeft JSLInt niet weer apart te downloaden en configureren, je kan naar [https://www.jslint.com/](https://www.jslint.com/).
+
+Nadelen:
+
+1. Je kan geen rules bepalen.
+2. Moeilijk om de regel te indentificeren die niet werkt.
+3. Je moet je code de hele tijd copy/pasten naar de JSLint website, je kan de linter niet runnen.
+
+**2. Eslint Lint**
 
 
-**Eslint Lint**
+
+
+
+
+
+
 
 **Linter die ik heb gekozen**
 
@@ -48,20 +97,3 @@ De fouten die ik voornamelijk kreeg waren de tabwidths. In mijn .prettierrc file
 Daarnaast kreeg ik ook te zien dat ik rond de 200 errors had. Doordat ik `npm run lint` invoerde in de terminal, runde mijn Eslint al mijn files. Onder andere het mapje 'node_modelus'. Door dit probleem op te lossen had ik een .eslintignore file aangemaakt en daarin mijn node_modules ingezet, zodat het map werd genegeerd tijdens het runnen van de linter.
 
 Bronnen: slides week 3 dlo, https://eslint.org/ , https://blog.cloudanalogy.com/how-to-improve-your-javascript-code-quality-with-eslint/ , https://enlear.academy/5-best-javascript-style-guides-640485e7b630 , https://www.crowdbotics.com/blog/most-compatible-frontend-backend-framework-pairings
-
-Formatter
-
-**Prettier**
-
-Ik heb _'Prettier'_ gekozen om te gebruiken als format om de volgende redenen:
-
-1. Prettier is fijn om te gebruiken als je in een team werkt.
-2. Styleguide
-3. Verandert de structuur van je css naar een overzichtelijkere structuur, maar niet de code zelf.
-5. Support veel codeertalen.
-6. Voorkomt dat de gebruiker fouten maakt.
-
-Bronnen: https://prettier.io/docs/en/install.html , https://www.youtube.com/watch?v=Gmz27agvLYg, https://enlear.academy/eslint-vs-prettier-57882d0fec1d
-
-
-
