@@ -30,5 +30,9 @@ Deze API's hadden allemaal te maken met landen/reizen/weer, dus vandaar de overw
 
 Ik vond de uitleg van deze API's erg vaag en snapte er ook niks van dus uiteindelijk heb ik geen van deze API's gebruikt. In plaats daarvan ben ik op Youtube gaan kijken en daar kwam uiteindelijk de Google Maps Javascript API uit. Ik kon over deze API veel tutorials vinden en verschillende uitleggen wat ik erg fijn vond. Daarom heb ik na lange tijd zoeken, besloten om de Google Maps Javascript API te proberen. Deze API zorgt ervoor dat je een Google Maps kaart te zien krijgt op je scherm. Zo kunnen gebruikers op zoeken waar bijvoorbeeld een continent ligt op de kaart. Ze kunnen dan in de TravelBuddy app blijven en hoeven dan bijvoorbeeld niet weer apart te googlen of de Google Maps app op te openen. Ook kan je nog een vlaggetje toevoegen als je de coordinaten van een plaats meegeeft. Ik heb zelf in de kaart de coordinaten van het TTH gegeven, omdat ik dat wel grappig vond :).
 
-De map werkt alleen niet volledig, omdat ik geen billing account heb. Uiteindelijk is dit het resultaat geworden.
+De map werkt alleen niet volledig, omdat ik geen billing account heb. Uiteindelijk is dit het resultaat geworden:
+<img width="1440" alt="Schermafbeelding 2022-06-30 om 09 33 29" src="https://user-images.githubusercontent.com/90140769/176620113-b39e9e0d-ee20-4e30-bf82-8721ab2e5ebb.png">
+
+
+
 
