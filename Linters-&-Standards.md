@@ -88,14 +88,14 @@ Nadelen:
 1. Configuratie vereist.
 2. Kan trager zijn.
 
-**Linter die ik heb gekozen**
+## Welke Linter heb ik gebruikt?
 
-Ik heb voor Eslint gekozen als linter om te gebruiken voor mijn werk. Eslint heeft een paar goede voordelen namelijk:
+Ik heb voor ESLint gekozen als linter om te gebruiken voor mijn werk. Eslint heeft een paar goede voordelen namelijk:
 
 
-**Hoe heb ik ESlint toegepast in mijn project?**
+**Hoe heb ik ESLint toegepast in mijn project?**
 
-1. Eslint heb ik als eerst via de terminal geïnstalleerd met de user guide _'Getting started'_ van https://eslint.org/. 
+1. ESLint heb ik als eerst via de terminal geïnstalleerd met de user guide _'Getting started'_ van https://eslint.org/. 
 
 Hieronder de inhoud van het Eslint package.
 
