@@ -24,5 +24,11 @@ Eerst gebruikte ik de _**location.href**_, maar dit werkte op de één of andere
 
 <img width="1440" alt="Schermafbeelding 2022-06-30 om 08 31 16" src="https://user-images.githubusercontent.com/90140769/176608265-161567c7-a3c5-4b76-909f-0e9a436df768.png">
 
+Het resultaat:
+
+
+https://user-images.githubusercontent.com/90140769/176609220-2ef4db3a-9498-412e-a90b-6b3c5a96d1b4.mov
+
+
 
 
