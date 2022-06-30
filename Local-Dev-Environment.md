@@ -4,7 +4,7 @@
 
 Code editors zijn text editors die gespecialiseerd zijn in het schrijven van software. Code editors maken het schrijven en lezen van broncode gemakkelijker door elementen en routines te onderscheiden, zodat programmeurs hun code gemakkelijker kunnen bekijken.
 
-Er bestaan heel veel code editors voor verschillende talen. De code editor waarmee ik nu werk Visual Studio Code. Ik heb dan ook besloten om een code editor te onderzoeken die bijna hetzelfde is als Visual Studio Code om te kijken welke van de twee theoretisch gezien beter.
+Er bestaan heel veel code editors voor verschillende talen. De code editor waarmee ik nu werk is Visual Studio Code. Ik heb dan ook besloten om een code editor te onderzoeken die bijna hetzelfde is als Visual Studio Code om te kijken welke van de twee theoretisch gezien beter is .
 
 > **Visual Studio Code**
 
@@ -28,15 +28,16 @@ Nadelen:
 
 Voordelen:
 
--
--
--
--
--
+- Geeft syntaxes aan in specifieke kleuren die gecustomized kunnen worden. 
+- Je kan veel talen gebruiken: makkelijk te gebruiken.
+- Apple silicon and linux arm64
+- Split editing
+- Plugin API
+- Cross-Platform UI: Sublime Text kan op Mac OS X, Windows en Linux worden gebruikt. De interfaces blijven allemaal hetzelfde.
 
 Nadelen:
 
--
+- Je krijgt een de hele tijd een pop van dat je moet betalen
 -
 -
 -
