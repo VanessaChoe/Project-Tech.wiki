@@ -19,16 +19,39 @@ Voordelen:
 6. Voorkomt dat de gebruiker fouten maakt.
 7. Je kan zelf rules bepalen / configureren.
 8. Makkelijk en snel om te installeren en te gebruiken.
+9. Na het saven wordt je code gelijk omgezet naar een mooiere versie.
 
-**2. [Beautifier](https://codebeautify.org/)**
+**2. [Beautifier](https://beautifier.io/)**
 
-Je hebt ook websites waar je bijvoorbeeld de code van je JavaScript of json file kopieert en plakt in een soort van _'validator'_. Deze runt de door jouw gekozen code en laat een mooie versie ervan zien. Beautify doet dit voor json files.
+Je hebt ook websites waar je bijvoorbeeld de code van je JavaScript of json file kopieert en plakt en kan beautifien. Deze runt de door jouw gekozen code en laat een mooie versie ervan zien. Beautify doet dit voor JavaScript files.
 
-Een voorbeeld van zo'n een website is Beautifier. Deze website is gericht op JavaScript bestanden. 
+Zie hieronder een voorbeeld:
 
-<img width="1440" alt="Schermafbeelding 2022-06-30 
-<img width="1440" alt="Schermafbeelding 2022-06-30 om 22 09 27" src="https://user-images.githubusercontent.com/90140769/176769425-5a443fdd-fc3c-44eb-bcd4-ef8d6ce3be5e.png">
-om 22 09 27" src="https://user-images.githubusercontent.com/90140769/176768997-a407dfbe-c465-4a4f-958c-c24b0f43c464.png">
+Before / After (1 wit regel weggehaald) 
+
+<img width="1440" alt="Schermafbeelding 2022-06-30 om 22 28 11" src="https://user-images.githubusercontent.com/90140769/176772555-feb8b611-03fb-4d42-b0f7-b34138559b1f.png">
+
+**3. [Beautify](https://codebeautify.org/)**
+
+Een voorbeeld van zo'n een website is Beautifier. Beautify doet dit voor json files. Het nadeel bij websites is dat je niet je code kan saven in je code editor en zo automatisch al omgezet wordt naar consistentere code, maar iedere keer dus je code moet copy/pasten. 
+
+Before 
+<img width="1432" alt="Schermafbeelding 2022-06-30 om 22 16 01" src="https://user-images.githubusercontent.com/90140769/176771859-96a50c1c-adc5-463f-9c61-e67a090dc708.png">
+
+After
+<img width="1440" alt="Schermafbeelding 2022-06-30 om 22 16 18" src="https://user-images.githubusercontent.com/90140769/176771869-b0fd388f-73b3-4dd4-ba7c-b9e0246174ab.png">
+
+***
+
+## Welke formatter heb ik gebruikt?
+
+Ik heb uiteindelijk gekozen om met Prettier te werken. Dit omdat ik alle talen gebruik in dit project gebruik die Prettier ondersteund.  Hierdoor hoefde ik alleen:
+
+1. Prettier te installeren --> Dit deed ik via de extension Prettier - Code formatter.
+2. Een prettierrc.json file aanmaken waar ik de rules in kon zetten.
+<img width="311" alt="Schermafbeelding 2022-06-30 om 22 34 46" src="https://user-images.githubusercontent.com/90140769/176773593-eb1bfb59-77b0-4448-8755-e3644de57fc5.png">
+
+3. Setting aanpassen van Prettier --> Instructies heb ik gevolgd via deze tutorial [https://www.youtube.com/watch?v=h3PJjP0nE98&t=145s](https://www.youtube.com/watch?v=h3PJjP0nE98&t=145s)
 
 
 ## Linters
@@ -40,6 +63,11 @@ Linter is een tool die code analyseert op (stylistische) errors en bugs. De Lint
 Welke Linters bestaan er? 
 
 **1. JSLInt**
+
+
+
+
+
 
 Voordelen:
 
