@@ -23,6 +23,8 @@ In het formulier heb ik dus voor elke vraag een section gemaakt met een id. Door
 
 Eerst gebruikte ik de _**location.href**_, maar dit werkte op de één of andere manier niet als ik hiermee twee keer een function schreef. De eerste function werd dan wel aangeroepen, maar de tweede die leek wel de hele tijd geblokkeerd te zijn door de eerste functie. Daarom ben ik gaan werken met de _**location.hash**_, de location.hash is juist voor het gebruiken van id's en werkte uiteindelijk ook voor mij. Ik heb uiteindelijk twee functies geschreven met de location.hash. Hieronder een voorbeeld:
 
+* Meer informatie over API's is te lezen op [API's research](https://github.com/VanessaChoe/Project-Tech/wiki/API's-Research).
+
 <img width="1440" alt="Schermafbeelding 2022-06-30 om 08 31 16" src="https://user-images.githubusercontent.com/90140769/176608265-161567c7-a3c5-4b76-909f-0e9a436df768.png">
 
 Het resultaat:
