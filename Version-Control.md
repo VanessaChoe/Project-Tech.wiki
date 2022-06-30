@@ -2,7 +2,7 @@
 
 **Wat is Github**
 
-Github is een hosting platform voor het controle van code (version control) en samenwerking. Github zou je ook nog kunnen beschouwen als portfolio voor een developer. Maar hoe gebruik je Github?
+Github is een hosting platform voor version control en samenwerking voor developers. Github zou je ook nog kunnen beschouwen als portfolio voor een developer. Maar hoe gebruik je Github?
 
 1. Maak een account aan op [https://github.com/](https://github.com/).
 2. Maak een repository aan (met de naam van je project bijvoorbeeld).
