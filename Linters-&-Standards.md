@@ -51,8 +51,8 @@ Ik heb uiteindelijk gekozen om met Prettier te werken. Dit omdat ik alle talen g
 2. Een prettierrc.json file aanmaken waar ik de rules in kon zetten.
 <img width="311" alt="Schermafbeelding 2022-06-30 om 22 34 46" src="https://user-images.githubusercontent.com/90140769/176773593-eb1bfb59-77b0-4448-8755-e3644de57fc5.png">
 
-3. Setting aanpassen van Prettier --> Instructies heb ik gevolgd via deze tutorial [https://www.youtube.com/watch?v=h3PJjP0nE98&t=145s](https://www.youtube.com/watch?v=h3PJjP0nE98&t=145s)
-
+3. Settings aanpassen van Prettier --> Instructies heb ik gevolgd via deze tutorial [https://www.youtube.com/watch?v=h3PJjP0nE98&t=145s](https://www.youtube.com/watch?v=h3PJjP0nE98&t=145s)
+4. Tot slot heb ik mijn code bij elke pagina opnieuw opgeslagen --> code stijl wordt aangepast, maar je code zelf niet!
 
 ## Linters
 
@@ -62,16 +62,11 @@ Linter is een tool die code analyseert op (stylistische) errors en bugs. De Lint
 
 Welke Linters bestaan er? 
 
-**1. JSLInt**
-
-
-
-
-
+**1. JSLint**
 
 Voordelen:
 
-1. Je hoeft JSLInt niet weer apart te downloaden en configureren, je kan naar [https://www.jslint.com/](https://www.jslint.com/).
+1. Je hoeft JSLint niet weer apart te downloaden en configureren, je kan naar [https://www.jslint.com/](https://www.jslint.com/).
 
 Nadelen:
 
@@ -81,22 +76,22 @@ Nadelen:
 
 **2. Eslint Lint**
 
+Voordelen:
 
+1. ESLint vindt snel problemen in je code en kan ze ook automatisch snel voor je oplossen (Voorbeeld: syntax en stylistsic errors). 
+2. ESLint geeft per regel en bestand aan waar je error zit.
+3. Specifieke error beschrijving
+4. Rode lijntjes die ook aangeven waar je fout zit.
 
+Nadelen:
 
-
-
-
-
+1. Configuratie vereist.
+2. Kan trager zijn.
 
 **Linter die ik heb gekozen**
 
 Ik heb voor Eslint gekozen als linter om te gebruiken voor mijn werk. Eslint heeft een paar goede voordelen namelijk:
 
-1. ESLint vindt snel problemen in je code en kan ze ook automatisch snel voor je oplossen (Voorbeeld: syntax en stylistsic errors). 
-2. 'Enforce code style'
-3. _"Can help you write better code by enforcing best practices."_
-4. _"Makes sure everybody codes in the same ‘dialect’"_
 
 **Hoe heb ik ESlint toegepast in mijn project?**
 
