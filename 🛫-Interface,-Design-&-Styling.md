@@ -13,4 +13,5 @@ Daarna ben ik mijn screendesign gaan ontwerpen.
 <img width="772" alt="Schermafbeelding 2022-07-01 om 00 09 01" src="https://user-images.githubusercontent.com/90140769/176787105-acd6fac7-faba-4123-943b-1e487aa437c8.png">
 
 ## Prototype
-Linkje naar mijn prototype: https://travelbuddyapp-pt.herokuapp.com/
+Bekijk mijn applicatie live op via de onderstaande link!
+> https://travelbuddyapp-pt.herokuapp.com/
