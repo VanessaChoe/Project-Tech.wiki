@@ -20,9 +20,9 @@
 * ⁉️ [Progressive Enhancement](https://github.com/VanessaChoe/Project-Tech/wiki/Progressive-Enhancement)
 * 🔎 [API's research](https://github.com/VanessaChoe/Project-Tech/wiki/API's-Research)
 * 👩🏼‍💼 [Client-side Component](https://github.com/VanessaChoe/Project-Tech/wiki/Client-side-Component)
-* 📃 [Readme](https://github.com/VanessaChoe/Project-Tech/wiki/Readme)
 
 # 🛫 Meta
+* 📃 [Readme](https://github.com/VanessaChoe/Project-Tech/wiki/Readme)
 * 📝 [Feedback](https://github.com/VanessaChoe/Project-Tech/wiki/Feedback)
 * 📉 [Process](https://github.com/VanessaChoe/Project-Tech/wiki/Process)
 * 📖 [Resources](https://github.com/VanessaChoe/Project-Tech/wiki/Resources)
