@@ -1,4 +1,4 @@
-## Requirments
+## Requirements
 
 De eisen waar mijn matching applicatie aan moet voldoen:
 
