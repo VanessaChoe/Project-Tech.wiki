@@ -8,7 +8,7 @@ Er bestaan heel veel code editors voor verschillende talen. De code editor waarm
 
 **Visual Studio Code**
 
-![Visual_Studio_Code_1 35_icon svg](https://user-images.githubusercontent.com/90140769/176731307-fc555633-617d-4fea-ae96-c0b1151dd66d.png)
+![vscode](https://user-images.githubusercontent.com/90140769/176732200-22517522-02bc-45fb-8821-850400070bcc.png)
 
 Voordelen:
 
@@ -26,6 +26,8 @@ Nadelen:
 
 **Sublime Text**
 
+![sublime text](https://user-images.githubusercontent.com/90140769/176732590-40baf89a-3f4a-4e67-b087-a8cbc11e1a56.png)
+
 Voordelen:
 
 - Geeft syntaxes aan in specifieke kleuren die gecustomized kunnen worden. 
@@ -41,6 +43,8 @@ Nadelen:
 - Werken met een license op een nieuw apparaat.
 
 **Atom**
+
+![atom](https://user-images.githubusercontent.com/90140769/176733041-5518dbfd-8d6c-47a4-8827-bd54536fecf4.png)
 
 Voordelen:
 
@@ -76,7 +80,7 @@ In VSC gebruik ik ook nog de extension _'EJS Language Support'_. Dit was een stu
 
 <img width="1401" alt="extensie" src="https://user-images.githubusercontent.com/90140769/168484137-4300e9cd-c34e-476a-bcc7-b745eb508d44.png">
 
-Bronnen: [https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews](https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews), [https://www.hostinger.com/tutorials/best-code-editors#3_Atom](https://www.hostinger.com/tutorials/best-code-editors#3_Atom)
+Bronnen: [https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews](https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews), [https://www.hostinger.com/tutorials/best-code-editors#3_Atom](https://www.hostinger.com/tutorials/best-code-editors#3_Atom), [https://www.google.com/search?q=sublime+text&sxsrf=ALiCzsZglsT7cQcmmusdgoxZrc9WfityRg:1656607351106&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiksMelz9X4AhWPsaQKHUWpC8IQ_AUoAXoECAIQAw&biw=1440&bih=789&dpr=2#imgrc=MRAFZ6UL9kRmOM](https://www.google.com/search?q=sublime+text&sxsrf=ALiCzsZglsT7cQcmmusdgoxZrc9WfityRg:1656607351106&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiksMelz9X4AhWPsaQKHUWpC8IQ_AUoAXoECAIQAw&biw=1440&bih=789&dpr=2#imgrc=MRAFZ6UL9kRmOM), [https://www.google.com/search?q=atom+text+editor&tbm=isch&ved=2ahUKEwj486Kmz9X4AhWPhv0HHatwDYwQ2-cCegQIABAA&oq=atom&gs_lcp=CgNpbWcQARgBMgQIABBDMgQIABBDMggIABCABBCxAzIECAAQQzIECAAQQzILCAAQgAQQsQMQgwEyBQgAEIAEMgUIABCABDIFCAAQgAQyBAgAEEM6BAgjECc6BAgAEB5Qs-QDWIjqA2DI9wNoA3AAeACAAVGIAdQCkgEBNZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=eNK9YvjXJI-N9u8Pq-G14Ag&bih=789&biw=1440#imgrc=VR_Int6rqhjoMM&imgdii=dAq6WbKLkMjtEM](https://www.google.com/search?q=atom+text+editor&tbm=isch&ved=2ahUKEwj486Kmz9X4AhWPhv0HHatwDYwQ2-cCegQIABAA&oq=atom&gs_lcp=CgNpbWcQARgBMgQIABBDMgQIABBDMggIABCABBCxAzIECAAQQzIECAAQQzILCAAQgAQQsQMQgwEyBQgAEIAEMgUIABCABDIFCAAQgAQyBAgAEEM6BAgjECc6BAgAEB5Qs-QDWIjqA2DI9wNoA3AAeACAAVGIAdQCkgEBNZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=eNK9YvjXJI-N9u8Pq-G14Ag&bih=789&biw=1440#imgrc=VR_Int6rqhjoMM&imgdii=dAq6WbKLkMjtEM)
 
 **Terminal**
 
