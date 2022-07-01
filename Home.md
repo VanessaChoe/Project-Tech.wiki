@@ -7,5 +7,4 @@ Benieuwd naar mijn onderzoek achter mijn feature en concept? Neem snel een kijkj
 Benieuwd naar mijn matching applicatie TravelBuddies? Klik op de volgende link:
 > https://travelbuddyapp-pt.herokuapp.com/
 
-<img width="886" alt="Schermafbeelding 2022-07-01 om 10 15 04" src="https://user-images.githubusercontent.com/90140769/176854189-718a2589-c778-48c0-8c39-b3242b805925.png">
-ba96-186f-43ae-a1a6-28e821f7209f.png">
+<img width="924" alt="Schermafbeelding 2022-07-01 om 10 15 04" src="https://user-images.githubusercontent.com/90140769/176854189-718a2589-c778-48c0-8c39-b3242b805925.png">
