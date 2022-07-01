@@ -14,6 +14,8 @@ Daarom ben ik onderzoek gaan doen naar verschillende matching applicaties die al
 
 ![screens-1](https://user-images.githubusercontent.com/90140769/176854943-205cb9bd-5e92-4630-b921-dd6a755d9abc.png)
 
+Tinder heeft handige features zoals, swipen/filteren en chatten. Je kan filteren op geslacht, maar bijvoorbeeld ook op afstand. Dit kan ik zeker meenemen in mijn applicatie.
+
 > [https://www.google.com/search?q=tinder&sxsrf=ALiCzsY6zSDupDDY2PJvOpv7uRegKvu0WA:1656663386160&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiRtpOFoNf4AhUPDOwKHXiyDRUQ_AUoAXoECAMQAw&biw=1410&bih=685&dpr=2#imgrc=0rk4VXo4YrDzZM](https://www.google.com/search?q=tinder&sxsrf=ALiCzsY6zSDupDDY2PJvOpv7uRegKvu0WA:1656663386160&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiRtpOFoNf4AhUPDOwKHXiyDRUQ_AUoAXoECAMQAw&biw=1410&bih=685&dpr=2#imgrc=0rk4VXo4YrDzZM)
 
 **2. Tourbar** 
