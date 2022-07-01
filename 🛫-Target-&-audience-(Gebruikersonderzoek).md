@@ -10,7 +10,7 @@ Daarom ben ik onderzoek gaan doen naar verschillende matching applicaties die al
 
 ## Onderzoek matching applicaties
 
-**1. Tinder **
+**1. Tinder**
 
 ![screens-1](https://user-images.githubusercontent.com/90140769/176854943-205cb9bd-5e92-4630-b921-dd6a755d9abc.png)
 
@@ -24,7 +24,7 @@ Daarom ben ik onderzoek gaan doen naar verschillende matching applicaties die al
 
 Deze app geeft je een overzicht om uit verschillende mensen te kiezen voor een gesprek. Dit kan ik meenemen voor het filteren op plaats/land. Je kan in deze app alleen geen persoonlijke profiel maken met wat informatie over jezelf. Het enige wat je in hoefde te vullen was een geboortedatum.
 
-3. TravelBuddy
+**3. TravelBuddy**
 
 ![8b51ed1f640adb08acdf555f46dbda14](https://user-images.githubusercontent.com/90140769/176855430-fbdfa49d-9735-4a16-8178-d139cfcac3c2.png)
 
