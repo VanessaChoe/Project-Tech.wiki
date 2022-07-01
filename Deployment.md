@@ -2,32 +2,39 @@
 
 Voor het deployen van mijn applicatie heb ik Heroku gebruikt. _'Heroku is een platform waarmee developers applicaties volledig in de cloud kunnen bouwen, uitvoeren en bedienen.'_ Heroku ondersteunt daarnaast ook nog veel programmeer talen.
 
-**Gebruik**
-
-Voor het gebruik van Heroku heb ik eerst een account aangemaakt. Vervolgens heb ik een deel van de Getting Started The Heroku CLI gevolgd voor het installeren van Heroku. Na het installeren van Heroku moest ik vervolgens een app aanmaken en beginnen met deployen. Hiervoor heb ik de uitleg CLI gevolgd uitleg gevolgd onder het kopje _'Deploy'_.
-
 ## Installatie
+
+Voordat ik mijn applicatie op Heroku kon zetten, moest ik eerst een account op [Heroku](https://www.heroku.com) maken. Daarna kon de installatie beginnen:
 
 Open je terminal en voer in:
 
-1. $ brew tap heroku/brew && brew install heroku
-2. $ heroku login
+1. `brew tap heroku/brew && brew install heroku`
+2. `heroku login`
+3. Vervolgens werd de browser geopend met een login button. Hier moest ik op drukken, waardoor je automatisch werd ingelogd.
 
-Tijdens het installeren kwam ik ook nog een error tegen. Deze heb ik uiteindelijk opgelost door Xcode te downloaden.
+**Waar ik tegen aan liep:**
+
+Tijdens het installeren kwam ik ook nog een error tegen, die niet veel mensen tegenkwamen. Deze heb ik uiteindelijk opgelost door Xcode te downloaden via de app store.
+
 Bronnen: https://devcenter.heroku.com/articles/heroku-cli
 
-## Deploy
+## App Deploy
 
-1. $ heroku login
-2. $ git add .
-3. $ git commit -am "make it better"
-4. $ git push heroku master
+Na het inloggen via je terminal, moest je de volgende commands invoeren:
 
-Bij het deployen van mijn app ben ik een aantallen keer error tegengekomen error:510 en error:503. 1 van de eerste error had ik opgelost door dit regeltje code "const port = process.env.PORT || 3000" aan te passen. Bij de tweede error had ik wat fouten in mijn code waardoor het deployen niet werkte. De derde error heb ik nog steeds niet kunnen oplossen...
+1. `git add .`
+2. `git commit -am "make it better"`
+3. `git push heroku main`
+4. Even wachten en je app is gedeployed!
 
-Voor het oplossen van de errors, keek ik vooral naar filmpjes op Youtube over de errors. Hierin werden vaak de meest voorkomende beginnersfouten besproken en opgelost. Ook hielp het om je logs te bekijken via de command $ heroku logs --tail om te kijken wat voor specifieke error je had.
+Bij het deployen van mijn app ben ik aantallen keren errors tegengekomen:
 
-**De twee fouten waar die ervoor zorgde dat mijn deployment niet lukte waren:**
+- error:510 en error:503. 
+- één van de eerste errors had ik opgelost door dit regeltje code `const port = process.env.PORT || 3000` aan te passen. 
+
+Voor het oplossen van de errors, keek ik vooral naar filmpjes op Youtube over de errors. Hierin werden vaak de meest voorkomende beginnersfouten besproken en opgelost. Ook hielp het om je logs te bekijken via de command `heroku logs --tail` om te kijken wat voor specifieke error je had.
+
+**De twee fouten die ervoor zorgde dat mijn deployment niet lukte waren:**
 
 1. ENV Variables niet in Heroku gezet.
 2. De code in mijn server.js van de error pagina, zat niet helemaal onderin het bestand.
