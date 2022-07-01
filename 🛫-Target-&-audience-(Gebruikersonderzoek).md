@@ -8,13 +8,29 @@ Iemand die op zoek is naar een reisbuddy om te reizen, is voornamelijk bezig met
 
 Daarom ben ik onderzoek gaan doen naar verschillende matching applicaties die al bestaan en heb ik gekeken hoe deze apps de behoeftes oplossen.
 
-**Vergelijkbare apps**
+## Onderzoek matching applicaties
 
-1. Tinder: Tinder heeft vergelijkbare functies die aansluiten op de interacties die ik heb bedacht. Bij Tinder denk je al snel aan swipen en chatten. Ook het filteren op geslacht komt hier van toepassingen.
+**1. Tinder **
 
-2. Tourbar: deze app geeft je een overzicht om uit verschillende mensen te kiezen voor een gesprek. Dit kan ik meenemen voor het filteren op plaats/land. Je kan in deze app alleen geen persoonlijke profiel maken met wat informatie over jezelf. Het enige wat je in hoefde te vullen was een geboortedatum.
+![screens-1](https://user-images.githubusercontent.com/90140769/176854943-205cb9bd-5e92-4630-b921-dd6a755d9abc.png)
 
-3. TravelBuddy: wat leuk is aan deze app is dat je al gelijk een feed krijgt te zien van berichten van mensen die op vakantie zijn/geweest. Zo lees je als gebruiker gelijk wat de ervaringen van andere gebruikers zijn met de app. Wat ook fijn is dat deze app een zoekbalk heeft met gelijk een menu van de meest bekende/gekozen plaatsen om naartoe te gaan. In deze app kan de gebruiker ook een eigen profiel maken door een stukje over zichzelf te schrijven en door het opgeven van een geslacht en geboortedatum.
+> [https://www.google.com/search?q=tinder&sxsrf=ALiCzsY6zSDupDDY2PJvOpv7uRegKvu0WA:1656663386160&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiRtpOFoNf4AhUPDOwKHXiyDRUQ_AUoAXoECAMQAw&biw=1410&bih=685&dpr=2#imgrc=0rk4VXo4YrDzZM](https://www.google.com/search?q=tinder&sxsrf=ALiCzsY6zSDupDDY2PJvOpv7uRegKvu0WA:1656663386160&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiRtpOFoNf4AhUPDOwKHXiyDRUQ_AUoAXoECAMQAw&biw=1410&bih=685&dpr=2#imgrc=0rk4VXo4YrDzZM)
+
+**2. Tourbar** 
+
+![b25f42762c8093d59c800cd6e4a5090e](https://user-images.githubusercontent.com/90140769/176855987-2a2bfb2b-0a9f-41c0-9e41-ba3c4648db3d.png)
+
+> [https://www.google.nl/search?q=Tourbar+app&tbm=isch&ved=2ahUKEwiQ8pCJodf4AhVn_bsIHVqbD4kQ2-cCegQIABAA&oq=Tourbar+app&gs_lcp=CgNpbWcQAzIECAAQGDIECAAQGDoECCMQJzoECAAQQzoFCAAQgAQ6CAgAEIAEELEDOggIABCxAxCDAToLCAAQgAQQsQMQgwE6BAgAEAM6BAgAEBNQgPMJWIiBCmDuggpoA3AAeACAAUiIAaAFkgECMTKYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=bq6-YpCDOef67_UP2ra-yAg&bih=685&biw=1410&hl=nl#imgrc=xibg-54dXTXk9M](https://www.google.nl/search?q=Tourbar+app&tbm=isch&ved=2ahUKEwiQ8pCJodf4AhVn_bsIHVqbD4kQ2-cCegQIABAA&oq=Tourbar+app&gs_lcp=CgNpbWcQAzIECAAQGDIECAAQGDoECCMQJzoECAAQQzoFCAAQgAQ6CAgAEIAEELEDOggIABCxAxCDAToLCAAQgAQQsQMQgwE6BAgAEAM6BAgAEBNQgPMJWIiBCmDuggpoA3AAeACAAUiIAaAFkgECMTKYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=bq6-YpCDOef67_UP2ra-yAg&bih=685&biw=1410&hl=nl#imgrc=xibg-54dXTXk9M)
+
+Deze app geeft je een overzicht om uit verschillende mensen te kiezen voor een gesprek. Dit kan ik meenemen voor het filteren op plaats/land. Je kan in deze app alleen geen persoonlijke profiel maken met wat informatie over jezelf. Het enige wat je in hoefde te vullen was een geboortedatum.
+
+3. TravelBuddy
+
+![8b51ed1f640adb08acdf555f46dbda14](https://user-images.githubusercontent.com/90140769/176855430-fbdfa49d-9735-4a16-8178-d139cfcac3c2.png)
+
+> [https://www.google.nl/search?q=TravelBuddy+app&hl=nl&tbm=isch&sxsrf=ALiCzsYNtTkp3_Zo-yO_6hVonitb3O2ceQ%3A1656663658706&source=hp&biw=1410&bih=685&ei=aq6-Yr3TKI2Ci-gPuPORcA&iflsig=AJiK0e8AAAAAYr68erwRkO7AYCRCwT1wam4Hq2hGXPOe&ved=0ahUKEwi9sIyHodf4AhUNwQIHHbh5BA4Q4dUDCAc&uact=5&oq=TravelBuddy+app&gs_lcp=CgNpbWcQAzIECAAQGDoECCMQJzoFCAAQgAQ6CAgAEIAEELEDOggIABCxAxCDAToLCAAQgAQQsQMQgwE6BAgAEAM6BAgAEB46BggAEB4QBToECAAQEzoGCAAQChAYUABYzRVgqxdoAHAAeACAAfgBiAGdCpIBBjExLjMuMZgBAKABAaoBC2d3cy13aXotaW1n&sclient=img#imgrc=SXMxgFP4-hvQEM](https://www.google.nl/search?q=TravelBuddy+app&hl=nl&tbm=isch&sxsrf=ALiCzsYNtTkp3_Zo-yO_6hVonitb3O2ceQ%3A1656663658706&source=hp&biw=1410&bih=685&ei=aq6-Yr3TKI2Ci-gPuPORcA&iflsig=AJiK0e8AAAAAYr68erwRkO7AYCRCwT1wam4Hq2hGXPOe&ved=0ahUKEwi9sIyHodf4AhUNwQIHHbh5BA4Q4dUDCAc&uact=5&oq=TravelBuddy+app&gs_lcp=CgNpbWcQAzIECAAQGDoECCMQJzoFCAAQgAQ6CAgAEIAEELEDOggIABCxAxCDAToLCAAQgAQQsQMQgwE6BAgAEAM6BAgAEB46BggAEB4QBToECAAQEzoGCAAQChAYUABYzRVgqxdoAHAAeACAAfgBiAGdCpIBBjExLjMuMZgBAKABAaoBC2d3cy13aXotaW1n&sclient=img#imgrc=SXMxgFP4-hvQEM)
+
+Wat leuk is aan deze app is dat je al gelijk een feed krijgt te zien van berichten van mensen die op vakantie zijn/geweest. Zo lees je als gebruiker gelijk wat de ervaringen van andere gebruikers zijn met de app. Wat ook fijn is dat deze app een zoekbalk heeft met gelijk een menu van de meest bekende/gekozen plaatsen om naartoe te gaan. In deze app kan de gebruiker ook een eigen profiel maken door een stukje over zichzelf te schrijven en door het opgeven van een geslacht en geboortedatum.
 
    Feature(s) van deze apps die ik meeneem in mijn ontwerp: 
 
