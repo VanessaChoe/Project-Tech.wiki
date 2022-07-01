@@ -34,7 +34,7 @@ Wat leuk is aan deze app is dat je al gelijk een feed krijgt te zien van bericht
 
 > [https://www.google.nl/search?q=TravelBuddy+app&hl=nl&tbm=isch&sxsrf=ALiCzsYNtTkp3_Zo-yO_6hVonitb3O2ceQ%3A1656663658706&source=hp&biw=1410&bih=685&ei=aq6-Yr3TKI2Ci-gPuPORcA&iflsig=AJiK0e8AAAAAYr68erwRkO7AYCRCwT1wam4Hq2hGXPOe&ved=0ahUKEwi9sIyHodf4AhUNwQIHHbh5BA4Q4dUDCAc&uact=5&oq=TravelBuddy+app&gs_lcp=CgNpbWcQAzIECAAQGDoECCMQJzoFCAAQgAQ6CAgAEIAEELEDOggIABCxAxCDAToLCAAQgAQQsQMQgwE6BAgAEAM6BAgAEB46BggAEB4QBToECAAQEzoGCAAQChAYUABYzRVgqxdoAHAAeACAAfgBiAGdCpIBBjExLjMuMZgBAKABAaoBC2d3cy13aXotaW1n&sclient=img#imgrc=SXMxgFP4-hvQEM](https://www.google.nl/search?q=TravelBuddy+app&hl=nl&tbm=isch&sxsrf=ALiCzsYNtTkp3_Zo-yO_6hVonitb3O2ceQ%3A1656663658706&source=hp&biw=1410&bih=685&ei=aq6-Yr3TKI2Ci-gPuPORcA&iflsig=AJiK0e8AAAAAYr68erwRkO7AYCRCwT1wam4Hq2hGXPOe&ved=0ahUKEwi9sIyHodf4AhUNwQIHHbh5BA4Q4dUDCAc&uact=5&oq=TravelBuddy+app&gs_lcp=CgNpbWcQAzIECAAQGDoECCMQJzoFCAAQgAQ6CAgAEIAEELEDOggIABCxAxCDAToLCAAQgAQQsQMQgwE6BAgAEAM6BAgAEB46BggAEB4QBToECAAQEzoGCAAQChAYUABYzRVgqxdoAHAAeACAAfgBiAGdCpIBBjExLjMuMZgBAKABAaoBC2d3cy13aXotaW1n&sclient=img#imgrc=SXMxgFP4-hvQEM)
 
-   Feature(s) van deze apps die ik meeneem in mijn ontwerp: 
+**   Feature(s) van deze apps die ik meeneem in mijn ontwerp: **
 
    - **Tinder** -->  Filteren op geslacht, het is voor de gebruiker erg belangrijk om te bepalen met welk geslacht hij/zij op vakantie wil. 
                      Daarom is het voor mijn applicatie erg belangrijk voor de gebruiker om te kunnen filteren op geslacht. Daarnaast wil je 
