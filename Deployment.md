@@ -36,4 +36,10 @@ Bronnen: https://devcenter.heroku.com/articles/heroku-cli
 
 ## ENV Variables
 
-Om de deployment te laten werken moest ik nog ENV variables is Heroku zetten.
+Om de deployment te laten werken op Heroku moest ik nog ENV variables is Heroku zetten. Mijn ENV variables in mijn .env bestand moest ik op Heroku bij settings en reveal config. vars neerzetten
+
+<img width="167" alt="Schermafbeelding 2022-07-01 om 11 47 10" src="https://user-images.githubusercontent.com/90140769/176870978-78a9cdbd-9fc4-4863-8247-716ab679ce16.png">
+<img width="290" alt="Schermafbeelding 2022-07-01 om 11 49 31" src="https://user-images.githubusercontent.com/90140769/176871287-8d665a1e-3da8-47b3-b998-b224e150dd39.png">
+
+
+
